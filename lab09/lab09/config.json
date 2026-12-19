@@ -1,0 +1,11 @@
+{
+  "max_text_len": 77,
+  "max_summary_words": 9,
+  "max_summary_len": 11,
+  "x_voc": 13683,
+  "y_voc": 2783,
+  "latent_dim": 256,
+  "embed_dim": 256,
+  "dropout": 0.4,
+  "enc_layers": 3
+}
